@@ -1,0 +1,55 @@
+{
+  "best_model": "SVM (RBF)",
+  "best_cv_accuracy": 0.6988,
+  "best_test_accuracy": 0.695,
+  "models": [
+    {
+      "name": "Logistic Regression",
+      "cv_mean": 0.68,
+      "cv_std": 0.003,
+      "test_accuracy": 0.66
+    },
+    {
+      "name": "Random Forest",
+      "cv_mean": 0.6925,
+      "cv_std": 0.0156,
+      "test_accuracy": 0.625
+    },
+    {
+      "name": "Gradient Boosting",
+      "cv_mean": 0.5837,
+      "cv_std": 0.0184,
+      "test_accuracy": 0.57
+    },
+    {
+      "name": "SVM (RBF)",
+      "cv_mean": 0.6988,
+      "cv_std": 0.0095,
+      "test_accuracy": 0.695
+    },
+    {
+      "name": "KNN",
+      "cv_mean": 0.5625,
+      "cv_std": 0.0175,
+      "test_accuracy": 0.54
+    },
+    {
+      "name": "MLP",
+      "cv_mean": 0.6126,
+      "cv_std": 0.0862,
+      "test_accuracy": 0.635
+    }
+  ],
+  "per_class_f1_best": {
+    "blues": 0.5128,
+    "classical": 0.9756,
+    "country": 0.5366,
+    "disco": 0.7143,
+    "hiphop": 0.7368,
+    "jazz": 0.878,
+    "metal": 0.6111,
+    "pop": 0.6316,
+    "reggae": 0.7805,
+    "rock": 0.5581
+  }
+}
